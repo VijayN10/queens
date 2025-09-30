@@ -38,7 +38,7 @@ castellatedMeshControls
     minRefinementCells 10;
     maxLoadUnbalance 0.1;
     nCellsBetweenLevels 2;
-    locationInMesh (16.29 64.82 1.94)    ;
+    locationInMesh (17.12 64.35 -0.00)    ;
     allowFreeStandingZoneFaces true;
     resolveFeatureAngle 30;
     features
