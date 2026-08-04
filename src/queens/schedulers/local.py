@@ -60,7 +60,7 @@ class Local(Dask):
         cluster = LocalCluster(
             n_workers=num_jobs,
             processes=True,
-            threads_per_worker=num_procs,
+            threads_per_worker=1,
             silence_logs=False,
         )
         client = Client(cluster)
