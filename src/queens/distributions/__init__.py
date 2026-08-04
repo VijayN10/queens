@@ -26,13 +26,16 @@ if TYPE_CHECKING:
     from queens.distributions.categorical import Categorical
     from queens.distributions.exponential import Exponential
     from queens.distributions.free_variable import FreeVariable
+    from queens.distributions.gamma import Gamma
     from queens.distributions.lognormal import LogNormal
     from queens.distributions.mean_field_normal import MeanFieldNormal
     from queens.distributions.multinomial import Multinomial
     from queens.distributions.normal import Normal
     from queens.distributions.particle import Particle
+    from queens.distributions.scipy_lognormal import ScipyLogNormal
     from queens.distributions.uniform import Uniform
     from queens.distributions.uniform_discrete import UniformDiscrete
+    from queens.distributions.weibull import Weibull
 
 
 class_module_map = extract_type_checking_imports(__file__)
